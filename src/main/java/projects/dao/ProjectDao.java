@@ -65,7 +65,7 @@ public class ProjectDao extends DaoBase {
 		//		+ "    difficulty,\r\n"
 		//		+ "    notes FROM project\r\n"
 		//		+ "    ORDER BY project_name";
-		String sql = "SELECT * FROM " + PROJECT_TABLE + " ORDER BY project_name ASC";
+		String sql = "SELECT * FROM " + PROJECT_TABLE + " ORDER BY project_id ASC";
 		
 		
 		try(Connection con = DbConnection.getConnection()) {
